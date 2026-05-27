@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-immersive-bg: #050507;
+  --color-immersive-header: #0a0a0f;
+  --color-immersive-card: #0d0d14;
+  --color-immersive-border: #2d2d3f;
+  --color-immersive-cyan: #00f2ff;
+  --color-immersive-glow: rgba(0, 242, 255, 0.4);
+}
+
+/* Custom background patterns */
+.bg-grid-pattern {
+  background-image: linear-gradient(to right, #2d2d3f 1px, transparent 1px),
+                    linear-gradient(to bottom, #2d2d3f 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Glass panel glow effects */
+.shadow-mesh-glow {
+  box-shadow: 0 0 20px rgba(0, 242, 255, 0.1), inset 0 0 12px rgba(255, 255, 255, 0.01);
+}
+
+.shadow-cyan-glow {
+  box-shadow: 0 0 15px rgba(0, 242, 255, 0.4);
+}
+
+.shadow-blue-glow {
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+}
+
+/* Scrollbar tweaks */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(10, 10, 15, 0.8);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 242, 255, 0.25);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 242, 255, 0.45);
+}
+

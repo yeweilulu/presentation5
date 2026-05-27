@@ -1,0 +1,6 @@
+{
+  "name": "硕果AI",
+  "description": "White-Box Agentic Consulting Engine Demo for product launches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
